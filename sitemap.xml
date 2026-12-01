@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://penny1nicole1.github.io/vscodepractice/index.html</loc>
+       <lastmod>2026-12-01T03:31:14+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://penny1nicole1.github.io/vscodepractice/about.html</loc>
+       <lastmod>2026-12-01T03:31:14+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://penny1nicole1.github.io/vscodepractice/product.html</loc>
+       <lastmod>2026-12-01T03:31:14+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://penny1nicole1.github.io/vscodepractice/pdf/System_Map_of_Bangkok_Rail_Transit_Network_eng.pdf</loc>
+       <lastmod>2026-12-01T03:31:14+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+</urlset>
